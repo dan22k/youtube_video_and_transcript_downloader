@@ -75,3 +75,4 @@ This will use the API key and other parameters specified in the `.env` file.
 If you have suggestions or improvements, feel free to submit a pull request or open an issue.
 
 
+# Enhanced version
